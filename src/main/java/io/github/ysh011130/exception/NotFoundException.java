@@ -19,6 +19,7 @@ public class NotFoundException extends BaseException {
     public NotFoundException(String code, String message) {
         this(code, message, message);   // logContent가 없으면 message를 그대로 사용
     }
+
     public NotFoundException(String code, String message, String logContent) {
         super(STATUS, code, message, logContent);
     }
